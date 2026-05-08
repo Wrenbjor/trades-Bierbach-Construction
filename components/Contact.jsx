@@ -59,7 +59,7 @@ const Contact = () => {
               </div>
               <div>
                 <div className="contact-block-label">Email</div>
-                <div className="contact-block-value">hello@bierbachconstruction.com</div>
+                <a href="mailto:hello@bierbachconstruction.com" className="contact-block-value">hello@bierbachconstruction.com</a>
               </div>
             </div>
 
