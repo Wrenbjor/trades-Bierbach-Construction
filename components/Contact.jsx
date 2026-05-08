@@ -46,7 +46,7 @@ const Contact = () => {
               </div>
               <div>
                 <div className="contact-block-label">Call or text</div>
-                <div className="contact-block-value">(856) 904-3234</div>
+                <a href="tel:+18569043234" className="contact-block-value">(856) 904-3234</a>
               </div>
             </div>
 

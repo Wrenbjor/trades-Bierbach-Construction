@@ -197,6 +197,21 @@ h1, h2, h3, h4, h5 {
   font-weight: 700;
   font-size: 15px;
 }
+.nav-phone a,
+.contact-block-value a {
+  color: inherit;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: color .2s ease;
+}
+.nav-phone a:hover,
+.contact-block-value a:hover,
+.nav-phone a:active,
+.contact-block-value a:active {
+  color: var(--accent);
+}
 .nav-phone-icon {
   width: 32px; height: 32px;
   border-radius: 50%;

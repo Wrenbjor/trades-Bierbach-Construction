@@ -32,7 +32,7 @@ const Footer = () => (
         <div>
           <h5>Contact</h5>
           <ul>
-            <li>(856) 904-3234</li>
+            <li><a href="tel:+18569043234">(856) 904-3234</a></li>
             <li>hello@bierbach<br/>construction.com</li>
             <li>South Jersey</li>
           </ul>
