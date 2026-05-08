@@ -1,0 +1,14 @@
+# Windows / WSL NTFS alternate data streams
+*:Zone.Identifier
+*Zone.Identifier*
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
