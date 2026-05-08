@@ -210,7 +210,7 @@ h1, h2, h3, h4, h5 {
   background: var(--ink); margin: 4px 0;
 }
 @media (max-width: 980px) {
-  .nav-links, .nav-phone { display: none; }
+  .nav-links, .nav-phone, .nav-cta .btn-primary { display: none; }
   .nav-burger { display: block; }
 }
 .nav-mobile {
